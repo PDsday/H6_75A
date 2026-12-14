@@ -142,21 +142,21 @@ void HwInit(void)
 	
 	CL2351_GPIO_Configuration();
 	
-// 	{
-// 		u32 Delay = 0;
-// 		u32 j = 0;
-// 		
-// 		while ((READ_DSP_PROGRAMER == 0) && (j++ < 100002));		//TAG
-// 		{		
-// 			Delay = (long long)Delay * 20 * 22 / 6 / 5 / 15;
-// 			
-// 			if (j > 100000)		
-// 			{
-// 				DSP_Programer(); 		//进入DSP编程模式
-// 				while (1);
-// 			}
-// 		}
-// 	}
+	{
+		u32 Delay = 0;
+		u32 j = 0;
+		
+		while ((READ_DSP_PROGRAMER == 0) && (j++ < 100002));		//TAG
+		{		
+			Delay = (long long)Delay * 20 * 22 / 6 / 5 / 15;
+			
+			if (j > 100000)		
+			{
+				DSP_Programer(); 		//进入DSP编程模式
+				while (1);
+			}
+		}
+	}
 	
 // 	PWR3_Configuration();				//PWR3口配置
 // 	

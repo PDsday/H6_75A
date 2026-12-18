@@ -169,18 +169,18 @@ u16 IAP_fLAG3[2] = {0X5555, 0XAAAA};
 * 输  出 : 无
 * 返  回 : 无
 *******************************************************************************/
-void Jump_bootloader()
-{
-    CPU_CRITICAL_ENTER();       												//关总中断
-	
-	//EraseFlash_IAP((u32)SJFlagADDR_Sector01, ErrRecord_PAGE_NUM);				//擦除原刷机标志位所在16K扇区1
-  //  WriteHalfWordToFlash(SJFlagADDR_Sector01,IAP_fLAG,2); 						//再写入刷机标志位
-	
-	EraseFlash_IAP((u32)SJFlagADDR, ErrRecord_PAGE_NUM);						//擦除现刷机标志位所在16K扇区3
-    WriteHalfWordToFlash(SJFlagADDR,IAP_fLAG,2); 								//再写入刷机标志位
-	
-    NVIC_SystemReset(); 														//复位
-}
+// void Jump_bootloader()
+// {
+//     CPU_CRITICAL_ENTER();       												//关总中断
+// 	
+// 	//EraseFlash_IAP((u32)SJFlagADDR_Sector01, ErrRecord_PAGE_NUM);				//擦除原刷机标志位所在16K扇区1
+//   //  WriteHalfWordToFlash(SJFlagADDR_Sector01,IAP_fLAG,2); 						//再写入刷机标志位
+// 	
+// 	EraseFlash_IAP((u32)SJFlagADDR, ErrRecord_PAGE_NUM);						//擦除现刷机标志位所在16K扇区3
+//     WriteHalfWordToFlash(SJFlagADDR,IAP_fLAG,2); 								//再写入刷机标志位
+// 	
+//     NVIC_SystemReset(); 														//复位
+// }
 
 /*******************************************************************************
 * 函数名 : 
